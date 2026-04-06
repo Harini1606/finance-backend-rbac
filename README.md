@@ -1,4 +1,4 @@
-# Finance Backend API 🚀
+# Finance Backend API 
 
 ## Overview
 A backend system for managing financial records with role-based access control and analytics.
